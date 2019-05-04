@@ -9,4 +9,4 @@ these are some events
 
 
 
-[[home]][[dragons]][[elements]]
+[[home]] [[dragons]] [[elements]] [[titans]]
