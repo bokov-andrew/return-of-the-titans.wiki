@@ -1,3 +1,3 @@
 Welcome to the return-of-the-titans wiki!
 
-Fred was a [titan].
+Fred was a [[titan]].
